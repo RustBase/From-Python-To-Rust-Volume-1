@@ -1,0 +1,417 @@
+[package]
+name = "from-python-to-rust-volume-1"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[dependencies]
+num-bigint = "0.5.1"
+rust_decimal = "1.43.0"
+
+# One binary per recipe. Run one with: cargo run --bin r02-04
+# The name is "r", the chapter number, "-" and the recipe number, each with two digits.
+
+[[bin]]
+name = "r01-01"
+path = "01-variables/01.01-read-a-rust-program-line-by-line-fn-main-blocks-comments-mac/main.rs"
+
+[[bin]]
+name = "r01-02"
+path = "01-variables/01.02-declare-a-variable/main.rs"
+
+[[bin]]
+name = "r01-03"
+path = "01-variables/01.03-declare-a-variable-you-will-change-later/main.rs"
+
+[[bin]]
+name = "r01-04"
+path = "01-variables/01.04-find-a-variable-s-type/main.rs"
+
+[[bin]]
+name = "r01-05"
+path = "01-variables/01.05-declare-a-constant/main.rs"
+
+[[bin]]
+name = "r01-06"
+path = "01-variables/01.06-declare-now-assign-later/main.rs"
+
+[[bin]]
+name = "r01-07"
+path = "01-variables/01.07-assign-two-variables-at-once-swap/main.rs"
+
+[[bin]]
+name = "r01-08"
+path = "01-variables/01.08-chained-assignment/main.rs"
+
+[[bin]]
+name = "r01-09"
+path = "01-variables/01.09-augmented-assignment/main.rs"
+
+[[bin]]
+name = "r01-10"
+path = "01-variables/01.10-reuse-a-variable-name-with-a-different-type-shadowing/main.rs"
+
+[[bin]]
+name = "r02-01"
+path = "02-conditions-and-loops-the-basics/02.01-boolean-literals-and-operators/main.rs"
+
+[[bin]]
+name = "r02-02"
+path = "02-conditions-and-loops-the-basics/02.02-if-elif-else/main.rs"
+
+[[bin]]
+name = "r02-03"
+path = "02-conditions-and-loops-the-basics/02.03-as-an-expression/main.rs"
+
+[[bin]]
+name = "r02-04"
+path = "02-conditions-and-loops-the-basics/02.04-instead-of-chains/main.rs"
+
+[[bin]]
+name = "r02-05"
+path = "02-conditions-and-loops-the-basics/02.05-loop/main.rs"
+
+[[bin]]
+name = "r02-06"
+path = "02-conditions-and-loops-the-basics/02.06-do-while/main.rs"
+
+[[bin]]
+name = "r02-07"
+path = "02-conditions-and-loops-the-basics/02.07-infinite-loop-that-returns-a-value/main.rs"
+
+[[bin]]
+name = "r02-08"
+path = "02-conditions-and-loops-the-basics/02.08-and/main.rs"
+
+[[bin]]
+name = "r02-09"
+path = "02-conditions-and-loops-the-basics/02.09-empty-body/main.rs"
+
+[[bin]]
+name = "r02-10"
+path = "02-conditions-and-loops-the-basics/02.10-for-i-in-range-n/main.rs"
+
+[[bin]]
+name = "r02-11"
+path = "02-conditions-and-loops-the-basics/02.11-including-negative-step/main.rs"
+
+[[bin]]
+name = "r02-12"
+path = "02-conditions-and-loops-the-basics/02.12-loop-backwards/main.rs"
+
+[[bin]]
+name = "r02-13"
+path = "02-conditions-and-loops-the-basics/02.13-break-out-of-nested-loops-labels/main.rs"
+
+[[bin]]
+name = "r03-01"
+path = "03-functions-the-basics/03.01-define-a-function/main.rs"
+
+[[bin]]
+name = "r03-02"
+path = "03-functions-the-basics/03.02-return-a-value-explicit-vs-last-expression/main.rs"
+
+[[bin]]
+name = "r03-03"
+path = "03-functions-the-basics/03.03-return-nothing-vs/main.rs"
+
+[[bin]]
+name = "r03-04"
+path = "03-functions-the-basics/03.04-ignore-a-value/main.rs"
+
+[[bin]]
+name = "r03-05"
+path = "03-functions-the-basics/03.05-comments-docstrings-and-runnable-doc-examples/main.rs"
+
+[[bin]]
+name = "r03-06"
+path = "03-functions-the-basics/03.06-scope-rules-block-scope-no-legb/main.rs"
+
+[[bin]]
+name = "r03-07"
+path = "03-functions-the-basics/03.07-recursion/main.rs"
+
+[[bin]]
+name = "r03-08"
+path = "03-functions-the-basics/03.08-lambdas-and-closures/main.rs"
+
+[[bin]]
+name = "r04-01"
+path = "04-thinking-in-rust/04.01-the-principles-rust-is-built-on-beside-the-zen-of-python/main.rs"
+
+[[bin]]
+name = "r04-02"
+path = "04-thinking-in-rust/04.02-types-are-checked-before-the-program-runs-type-hints-enforce/main.rs"
+
+[[bin]]
+name = "r04-03"
+path = "04-thinking-in-rust/04.03-blocks-are-expressions-the-last-line-is-the-return-value/main.rs"
+
+[[bin]]
+name = "r04-04"
+path = "04-thinking-in-rust/04.04-a-value-has-exactly-one-owner-why-can-make-unusable/main.rs"
+
+[[bin]]
+name = "r04-05"
+path = "04-thinking-in-rust/04.05-borrow-instead-of-copy-and/main.rs"
+
+[[bin]]
+name = "r04-06"
+path = "04-thinking-in-rust/04.06-follow-a-reference-to-its-value-dereference-and-x-patterns/main.rs"
+
+[[bin]]
+name = "r04-07"
+path = "04-thinking-in-rust/04.07-clone-when-you-really-want-a-copy/main.rs"
+
+[[bin]]
+name = "r04-08"
+path = "04-thinking-in-rust/04.08-which-types-copy-silently-and-which-move/main.rs"
+
+[[bin]]
+name = "r04-09"
+path = "04-thinking-in-rust/04.09-delete-a-variable/main.rs"
+
+[[bin]]
+name = "r04-10"
+path = "04-thinking-in-rust/04.10-check-if-two-names-point-at-the-same-object/main.rs"
+
+[[bin]]
+name = "r04-11"
+path = "04-thinking-in-rust/04.11-is-a-type-not-a-value-in-two-minutes/main.rs"
+
+[[bin]]
+name = "r04-12"
+path = "04-thinking-in-rust/04.12-errors-are-return-values-and-in-two-minutes/main.rs"
+
+[[bin]]
+name = "r04-13"
+path = "04-thinking-in-rust/04.13-conditions-take-a/main.rs"
+
+[[bin]]
+name = "r04-14"
+path = "04-thinking-in-rust/04.14-the-six-compiler-errors-you-will-meet-first-e0382-e0502-e049/main.rs"
+
+[[bin]]
+name = "r05-01"
+path = "05-tuples-and-fixed-size-arrays/05.01-create-and-access-a-tuple/main.rs"
+
+[[bin]]
+name = "r05-02"
+path = "05-tuples-and-fixed-size-arrays/05.02-unpack-a-tuple/main.rs"
+
+[[bin]]
+name = "r05-03"
+path = "05-tuples-and-fixed-size-arrays/05.03-nested-unpacking-and-ignoring-parts/main.rs"
+
+[[bin]]
+name = "r05-04"
+path = "05-tuples-and-fixed-size-arrays/05.04-single-element-and-empty-tuples/main.rs"
+
+[[bin]]
+name = "r05-05"
+path = "05-tuples-and-fixed-size-arrays/05.05-slice-or-iterate-a-tuple/main.rs"
+
+[[bin]]
+name = "r05-06"
+path = "05-tuples-and-fixed-size-arrays/05.06-fixed-size-arrays/main.rs"
+
+[[bin]]
+name = "r05-07"
+path = "05-tuples-and-fixed-size-arrays/05.07-compare-for-ordering-on-tuples-strings-lists/main.rs"
+
+[[bin]]
+name = "r05-08"
+path = "05-tuples-and-fixed-size-arrays/05.08-the-three-kinds-borrow-mutably-borrow-consume/main.rs"
+
+[[bin]]
+name = "r05-09"
+path = "05-tuples-and-fixed-size-arrays/05.09-return-a-tuple-from-a-function/main.rs"
+
+[[bin]]
+name = "r05-10"
+path = "05-tuples-and-fixed-size-arrays/05.10-return-multiple-values/main.rs"
+
+[[bin]]
+name = "r05-11"
+path = "05-tuples-and-fixed-size-arrays/05.11-compare-and-sort-tuples/main.rs"
+
+[[bin]]
+name = "r06-01"
+path = "06-numbers/06.01-choose-an-integer-type-python-has-one-rust-has-twelve/main.rs"
+
+[[bin]]
+name = "r06-02"
+path = "06-numbers/06.02-write-a-numeric-literal/main.rs"
+
+[[bin]]
+name = "r06-03"
+path = "06-numbers/06.03-handle-integer-overflow-explicitly/main.rs"
+
+[[bin]]
+name = "r06-04"
+path = "06-numbers/06.04-convert-between-numeric-types/main.rs"
+
+[[bin]]
+name = "r06-05"
+path = "06-numbers/06.05-true-division-of-two-integers/main.rs"
+
+[[bin]]
+name = "r06-06"
+path = "06-numbers/06.06-integer-division-and-remainder-and-with-negatives/main.rs"
+
+[[bin]]
+name = "r06-07"
+path = "06-numbers/06.07-exponent/main.rs"
+
+[[bin]]
+name = "r06-08"
+path = "06-numbers/06.08-absolute-value-min-max-clamp/main.rs"
+
+[[bin]]
+name = "r06-09"
+path = "06-numbers/06.09-floor-ceil-truncate/main.rs"
+
+[[bin]]
+name = "r06-10"
+path = "06-numbers/06.10-round-a-float-python-rounds-half-to-even/main.rs"
+
+[[bin]]
+name = "r06-11"
+path = "06-numbers/06.11-infinity-and-nan/main.rs"
+
+[[bin]]
+name = "r06-12"
+path = "06-numbers/06.12-compare-floats-safely/main.rs"
+
+[[bin]]
+name = "r06-13"
+path = "06-numbers/06.13-bit-operations-and-shifts/main.rs"
+
+[[bin]]
+name = "r06-14"
+path = "06-numbers/06.14-parse-a-number-from-a-string/main.rs"
+
+[[bin]]
+name = "r06-15"
+path = "06-numbers/06.15-integers-that-never-overflow-python/main.rs"
+
+[[bin]]
+name = "r06-16"
+path = "06-numbers/06.16-exact-decimals/main.rs"
+
+[[bin]]
+name = "r07-01"
+path = "07-booleans-comparison-none/07.01-test-if-a-list-string-or-dict-is-empty-truthiness/main.rs"
+
+[[bin]]
+name = "r07-02"
+path = "07-booleans-comparison-none/07.02-chained-comparisons/main.rs"
+
+[[bin]]
+name = "r07-03"
+path = "07-booleans-comparison-none/07.03-ternary-expression/main.rs"
+
+[[bin]]
+name = "r07-04"
+path = "07-booleans-comparison-none/07.04-test-if-a-value-is/main.rs"
+
+[[bin]]
+name = "r07-05"
+path = "07-booleans-comparison-none/07.05-give-a-default-when-a-value-is/main.rs"
+
+[[bin]]
+name = "r07-06"
+path = "07-booleans-comparison-none/07.06-return-from-a-function-as-return-type/main.rs"
+
+[[bin]]
+name = "r07-07"
+path = "07-booleans-comparison-none/07.07-test-a-value-against-several-patterns-x-in-a-b-matches/main.rs"
+
+[[bin]]
+name = "r08-01"
+path = "08-strings-the-type/08.01-write-a-string-literal-single-double-triple-quotes-one-synta/main.rs"
+
+[[bin]]
+name = "r08-02"
+path = "08-strings-the-type/08.02-vs-vs-which-to-use-where/main.rs"
+
+[[bin]]
+name = "r08-03"
+path = "08-strings-the-type/08.03-convert-between-and/main.rs"
+
+[[bin]]
+name = "r08-04"
+path = "08-strings-the-type/08.04-raw-strings/main.rs"
+
+[[bin]]
+name = "r08-05"
+path = "08-strings-the-type/08.05-multi-line-strings/main.rs"
+
+[[bin]]
+name = "r08-06"
+path = "08-strings-the-type/08.06-get-the-length-of-a-string-counts-bytes-here/main.rs"
+
+[[bin]]
+name = "r08-07"
+path = "08-strings-the-type/08.07-index-a-character/main.rs"
+
+[[bin]]
+name = "r08-08"
+path = "08-strings-the-type/08.08-convert-anything-to-a-string/main.rs"
+
+[[bin]]
+name = "r08-09"
+path = "08-strings-the-type/08.09-convert-a-char-to-its-code-point-and-back/main.rs"
+
+[[bin]]
+name = "r09-01"
+path = "09-formatting/09.01-f-strings/main.rs"
+
+[[bin]]
+name = "r09-02"
+path = "09-formatting/09.02-width-alignment-fill/main.rs"
+
+[[bin]]
+name = "r09-03"
+path = "09-formatting/09.03-precision/main.rs"
+
+[[bin]]
+name = "r09-04"
+path = "09-formatting/09.04-debug-vs-display-vs/main.rs"
+
+[[bin]]
+name = "r09-05"
+path = "09-formatting/09.05-print-to-stderr/main.rs"
+
+[[bin]]
+name = "r10-01"
+path = "10-string-operations/10.01-concatenate/main.rs"
+
+[[bin]]
+name = "r10-02"
+path = "10-string-operations/10.02-change-a-string-in-place/main.rs"
+
+[[bin]]
+name = "r10-03"
+path = "10-string-operations/10.03-strip-whitespace/main.rs"
+
+[[bin]]
+name = "r10-04"
+path = "10-string-operations/10.04-find-a-substring/main.rs"
+
+[[bin]]
+name = "r10-05"
+path = "10-string-operations/10.05-replace/main.rs"
+
+[[bin]]
+name = "r10-06"
+path = "10-string-operations/10.06-upper-lower/main.rs"
+
+[[bin]]
+name = "r10-07"
+path = "10-string-operations/10.07-slice-a-string/main.rs"
+
+[[bin]]
+name = "r10-08"
+path = "10-string-operations/10.08-test-character-classes/main.rs"
